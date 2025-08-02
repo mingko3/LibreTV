@@ -2,7 +2,7 @@
   "watch": [
     "server.mjs",
     "*.html",
-    ".env"
+    ".env", "js"
   ],
   "ext": "js,mjs,json,html,css",
   "ignore": [
